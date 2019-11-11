@@ -1,9 +1,29 @@
 # Welcome to the RGT wiki!
 
-Hi there, before you proceed you know that if RGT is the right software solution for you.
+Hi there, before you proceed, you should know if RGT is the right software solution for you.
 
 ## What is RGT used for?
+
 * RGT is used to export the **gremlin alleles structures** from **Targeted sequencing reads** (Amplicon sequencing)
 * RGT is not used to export any gremlin alleles. The **R** in RGT is for Repeats, RGT is only used for **Simple Sequence  Repeats** structures (Microsatellites) 
 * RGT plots the number of reads vs the number of repeat units in repeat structures in those reads.
-* RGT also plots (in 3D) repeat units vs each other with their abundance, more details in the results interpretation section 
+* RGT also plots (in 3D) repeat units vs each other with their abundance, more details in the results interpretation section.
+
+## Ok, you think you have the right data, can you use RGT 🤔?
+
+* ### Take it easy ☺️ .. make sure you have targeted sequencing files of a repeat locus
+* ### These should be fastq files, what if you have the tar.gz files 😮 ?!
+    * don't panic.. just Unizp them, it's just one linux command, or double click on them if you work from MacOS
+    * An example of the linux command: `tar xvzf file.tar.gz`
+* ###  Do you have forward and reverse reads?
+    * RGT only works on one direction. So, you better remove the other direction files from he directory.
+    * If RGT works on both reads it will treat every file as a separate sample, meaning you will have results for both, and those for the other direction will be meaningless
+        * By the other direction I mean the reverse strand if you are working on the forward strand, or the forward strand if you are working on the reverse strand.
+* ### These files are usually multiplexed with reads from other loci:
+    * The optimum use case will be using demultiplexed files:
+        * In this case: you will have informative percentage of discarded reads, otherwise it will just depend on the percentage of reads from the chosen loci to all other reads in the file.
+        * In the case of running RGT on multiplexed files, you may end up with structures from other loci, especially if you don't use flanking sequences.
+        * But in most cases it will just work, if you are too lazy 😴 you can run the multiplexed files as long as you put into consideration that you don't care about the percentage of discarded reads.
+
+
+Now if you think you are ready.. let's genotype some repeats the, go to the [usage](https://github.com/hossam26644/RGT/wiki/Usage) page
