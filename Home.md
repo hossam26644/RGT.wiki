@@ -1,6 +1,7 @@
 # Welcome to the RGT wiki!
+> "We are what we repeatedly do. Excellence, then, is not an act, but a habit" Aristotle.
 
-Hi there, before you proceed, you should know if RGT is the right software solution for you.
+## Is RGT the right software solution for you?
 
 ## What is RGT used for?
 
