@@ -25,12 +25,12 @@
 * e.g: The conventional form of exporting HD loci is: [CAG]n[CAACAG]n[CCGCCA]n[CCG]n[CCT]n
 While grouping by any repeating unit results in exporting the loci in the following form: [CAG]17CAACA[GCC]nA[CCG]10[CCT]2
 
-### “Min_size_repeate”: 
+### “min_size_repeate”: 
 * minimum number of repeat units within the repeat sequence, to be considered by the software
 * e.g setting this value as 5 will discard all repeats that has repeat units less than 5 units, [CTG]4 will be discarded in this case
 * Default value is **5** (if the user doesn't set a value)
 
-### "Max_interrupt_tract": 
+### "max_interrupt_tract": 
 * The maximum number of bases that does not form a repeat unit within the repeat sequence
 * Default value is **5** (if the you don't set a value)
 
@@ -41,17 +41,17 @@ While grouping by any repeating unit results in exporting the loci in the follow
     * If you didn't see this another tiny peak then don't worry about this value
 * Default value is **False** (if the you don't set a value)
 
-### "Discarded_reads_flag_percentage": 
+### "discarded_reads_flag_percentage": 
 * The minimum percentage of discarded reads to flag the sample
 * Reads are discarded when the upstream flank is not found, or when the downstream flank is not found and the user raised the flag of **“discard_reads_with_no_end_flank”**
 * Default value is **10%** (if the you don't set a value)
 
-### “Reverse_strand”: 
+### “reverse_strand”: 
 * A true or false value of whether the user is working on the reverse strand
 * More details about working on the reverse strand here
 * Default value is **False** (if the user doesn't set a value)
 
-### “Minimum_no_of_reads”: 
+### “minimum_no_of_reads”: 
 * minimum number of the most abundant identified allele reads
 * Having less reads than this threshold will flag the sample to the user
 * Default value is **30** (if the you don't set a value), you are advised to change this value to a higher threshold depending on your sample, an experimental run might help identify the optimum number 
@@ -63,10 +63,10 @@ While grouping by any repeating unit results in exporting the loci in the follow
 * They are put into a json form, so it's like a json form within a json file
     * **"X_units"**: the units to have their count plotted on the x-axis
     * **"z_units"**: the units to have their count plotted on the z-axis
-    * **"Before_x_seq"**: the sequence expected before the x-units
+    * **"before_x_seq"**: the sequence expected before the x-units
     * **"after_x_seq"**: the sequence expected after the x-units
-    * **"Before_z_seq"**: the sequence expected before the x-units
-    * **"After_z_seq"**: the sequence expected after the z-units
+    * **"before_z_seq"**: the sequence expected before the x-units
+    * **"after_z_seq"**: the sequence expected after the z-units
 * The before and after sequence are used to identify the region of the repeat units, it is introduced to identify a specific region of repeat units when the repeat structure is complex and the units appear in more than one location
 * You can leave any field blank (except the units on the axises of course)
 * If the repeat units are after or before the flanking sequence, just put the after seq. or before seq. blank
