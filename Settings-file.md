@@ -71,11 +71,24 @@ While grouping by any repeating unit results in exporting the loci in the follow
 * Having less reads than this threshold will flag the sample to the user
 * Default value is **30** (if the you don't set a value), you are advised to change this value to a higher threshold depending on your sample, an experimental run might help identify the optimum number 
 
-"3D_plot_parameters": parameters for the 3D plot
-"X_units": the units to have their count plotted on the x-axis
-"z_units": the units to have their count plotted on the z-axis
-"Before_x_seq": the sequence expected before the x-units
-"after_x_seq": the sequence expected after the x-units
-"Before_z_seq": the sequence expected before the x-units
-"After_z_seq": the sequence expected after the z-units
-The before and after sequence are used to identify the region of the repeat units, it is introduced to identify a specific region of repeat units when the repeat structure is complex and the units appear in more than one location
+***
+
+### "3D_plot_parameters":
+* Parameters for the 3D plot
+* They are put into a json form, so it's like a json form within a json file
+    * **"X_units"**: the units to have their count plotted on the x-axis
+    * **"z_units"**: the units to have their count plotted on the z-axis
+    * **"Before_x_seq"**: the sequence expected before the x-units
+    * **"after_x_seq"**: the sequence expected after the x-units
+    * **"Before_z_seq"**: the sequence expected before the x-units
+    * **"After_z_seq"**: the sequence expected after the z-units
+* The before and after sequence are used to identify the region of the repeat units, it is introduced to identify a specific region of repeat units when the repeat structure is complex and the units appear in more than one location
+* You can leave any field blank (except the units on the axises of course)
+* If the repeat units are after or before the flanking sequence, just put the after seq. or before seq. blank
+    * "Before_z_seq" : ""
+* You can put more than one repeat unit on the axis
+    * e.g: "X_units" :["CAA","CAG"]
+    * If it is only one unit, it also has to be put in the form of a set: "X_units" :["CAA"]
+* But you only specify one region, meaning the before seq. and after seq. are just one value
+
+
