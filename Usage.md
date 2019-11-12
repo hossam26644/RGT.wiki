@@ -18,7 +18,7 @@
 
 ## Let's genotype some repeats:
 * Download the RGT executable from [sourceforge](https://sourceforge.net/projects/rgt/) 
-* Navigate to the directory RGT excitable is in
+* Navigate to the directory RGT executable is in
 * command should look like this:
 
 `./RGT -i path/to/your/fastqfiles -o path/to/your/desired/outputdirectory -s path/to/settings/file `
