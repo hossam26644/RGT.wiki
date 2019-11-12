@@ -6,3 +6,4 @@
     3. [Using the reverse strand for analysis](https://github.com/hossam26644/RGT/wiki/Reverse-strand)
     3. [The exploration mode](https://github.com/hossam26644/RGT/wiki/The-exploration-mode)
 4. [Interpreting results](https://github.com/hossam26644/RGT/wiki/Interpreting-results)
+    1. [results summary spreadsheet](https://github.com/hossam26644/RGT/wiki/results-summary-spreadsheet)
