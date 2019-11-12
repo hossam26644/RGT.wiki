@@ -22,3 +22,10 @@
     * _genotype_ sheet will hold every identified structure, with the number of repeat units identified in it, and the number of reads having it
     * _counts_ sheet will hold the number of repeat units (regardless of structure) and the number of reads having such a number
     * _unique counts_ is the same as the _counts_ sheet, except for it exports the number of the specific repeat units identified by the user
+
+## Through all result files, traffic light colour coding is used:
+* Red for samples that are probably miss-genotyped by RGT ![#f03c15](https://placehold.it/15/f03c15/000000?text=+)
+* Green for samples that are probably genotyped correctly by RGT ![#00ff00](https://placehold.it/15/00ff00/000000?text=+)
+* Orange for samples that requires user manual checking ![#ffa500](https://placehold.it/15/ffa500/000000?text=+) 
+
+
