@@ -106,7 +106,7 @@ While grouping by any repeating unit results in exporting the loci in the follow
 ***
 
 ## The exploration mode (I just made that name while writing the manual 😃) :
-####  You can explore files that you don't know there contents (e.g. unannotated files) by:
+####  You can explore files that you don't know their contents (e.g. unannotated files) by:
 * Not specifying flanking sequences (don't put the keys)
 * Put every repeat unit you can think of
 * Put larger allowance for interruptions and smaller allowed repeat structures
