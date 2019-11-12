@@ -50,7 +50,7 @@
 * You don't type the dollar sign "$" in the command, it just means what follows is a unix command
 
 ## Why can't I install it using apt-get or pip:
-* Because I am a lazy person and I didn't put it on either
+* Because I am a lazy person 💤  and I didn't put it on either
 
 ## What if I want to run it from the source code?
 * `$  pip3 install -r requirements.txt`
