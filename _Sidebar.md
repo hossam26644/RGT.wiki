@@ -5,4 +5,4 @@
     1. [Settings file fields](https://github.com/hossam26644/RGT/wiki/Settings-file-fields)
     3. [Using the reverse strand for analysis](https://github.com/hossam26644/RGT/wiki/Reverse-strand)
     3. [The exploration mode](https://github.com/hossam26644/RGT/wiki/The-exploration-mode)
-4. [Interpreting results](https://github.com/hossam26644/RGT/wiki/Settings-file)
+4. [Interpreting results](https://github.com/hossam26644/RGT/wiki/Interpreting-results)
