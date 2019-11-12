@@ -3,4 +3,5 @@
     1. [First use recommendations](https://github.com/hossam26644/RGT/wiki/First-use-recommendations)
 3. [Settings file](https://github.com/hossam26644/RGT/wiki/Settings-file)
     1. [Settings file fields](https://github.com/hossam26644/RGT/wiki/Settings-file-fields)
+    3. [Using the reverse strand](https://github.com/hossam26644/RGT/wiki/The-exploration-mode)
     3. [The exploration mode](https://github.com/hossam26644/RGT/wiki/The-exploration-mode)
