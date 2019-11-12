@@ -8,3 +8,4 @@
 4. [Interpreting results](https://github.com/hossam26644/RGT/wiki/Interpreting-results)
     1. [Results summary spreadsheet](https://github.com/hossam26644/RGT/wiki/Results-summary-spreadsheet)
     2. [2d plots](https://github.com/hossam26644/RGT/wiki/2d-plots)
+    3. [3d plots](https://github.com/hossam26644/RGT/wiki/3d-plots)
