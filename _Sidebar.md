@@ -1,6 +1,2 @@
-* ldafck
-
-* ;dkjahs
-    * asdgfouasd
-* ### you;
-* ## guilt;
+1. Main
+2. Settings file
