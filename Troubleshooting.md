@@ -1,3 +1,2 @@
-The troubleshooting guide:
-
+> “I don’t fix problems. I fix my thinking. Then problems fix themselves.” Louise Hay
 ### First refer to the "Some recommendations (To make life easier)" section in the [usage](https://github.com/hossam26644/RGT/wiki/Usage) page.
