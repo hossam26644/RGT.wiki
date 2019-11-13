@@ -5,8 +5,8 @@
 * One direction amplicon sequencing reads (forward or reverse)
 * Preferably demultiplexed
 ### 2. Settings file
-* You can check the settings file from here
-* You can take a look on sample settings files from here
+* You can check the settings file from [here](https://github.com/hossam26644/RGT/wiki/Settings-file)
+* You can take a look on sample settings files from [here](https://sourceforge.net/projects/rgt/files/Settings_files_samples/)
 ### 3. Output directory
 * You may want to specify an output directory for the results
 * If the output directory doesn't RGT will try to create it for you
