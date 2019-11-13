@@ -11,7 +11,7 @@
   "SecondKey": "SecondValue"
 }
 ```
-* I would suggest start by modifying a settings file from here, instead of writing one from scratch
+* I would suggest start by modifying a settings file from [here](https://sourceforge.net/projects/rgt/files/Settings_files_samples/), instead of writing one from scratch
 
 ***
 
