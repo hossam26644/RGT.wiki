@@ -48,7 +48,7 @@ While grouping by any repeating unit results in exporting the loci in the follow
 
 ### “reverse_strand”: 
 * A true or false value of whether the user is working on the reverse strand
-* More details about working on the reverse strand here
+* More details about working on the reverse strand [here](https://github.com/hossam26644/RGT/wiki/Reverse-strand)
 * Default value is **False** (if the user doesn't set a value)
 
 ### “minimum_no_of_reads”: 
