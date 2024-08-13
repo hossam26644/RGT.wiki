@@ -22,7 +22,8 @@
 * command should look like this:
 
 `$ ./RGT -i path/to/your/fastqfiles -o path/to/your/desired/outputdirectory -s path/to/settings/file `  
-or `$ ./'RGT(linux)' -i path/to/your/fastqfiles -o path/to/your/desired/outputdirectory -s path/to/settings/file ` (if you have not removed the parentheses from the linux executable)
+or  
+`$ ./'RGT(linux)' -i path/to/your/fastqfiles -o path/to/your/desired/outputdirectory -s path/to/settings/file ` (if you have not removed the parentheses from the linux executable)
 
 ## Why can't I install it using apt-get or pip:
 * Because I am a lazy person 💤  and I didn't put it on either
