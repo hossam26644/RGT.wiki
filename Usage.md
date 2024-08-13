@@ -21,7 +21,7 @@
 * Navigate to the directory RGT executable is in
 * command should look like this:
 
-`$ ./RGT -i path/to/your/fastqfiles -o path/to/your/desired/outputdirectory -s path/to/settings/file ` \n
+`$ ./RGT -i path/to/your/fastqfiles -o path/to/your/desired/outputdirectory -s path/to/settings/file `  
 or `$ ./'RGT(linux)' -i path/to/your/fastqfiles -o path/to/your/desired/outputdirectory -s path/to/settings/file ` (if you have not removed the parentheses from the linux executable)
 
 ## Why can't I install it using apt-get or pip:
