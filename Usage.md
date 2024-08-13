@@ -9,20 +9,20 @@
 * You can take a look on sample settings files from [here](https://sourceforge.net/projects/rgt/files/Settings_files_samples/)
 ### 3. Output directory
 * You may want to specify an output directory for the results
-* If the output directory doesn't RGT will try to create it for you
-* If you don't specify an output directory RGT will create a directory from were it is located an put the results inside
+* If the output directory doesn't already exists, RGT will create it for you
 ### 4. Number of threads (optional)
 * By default RGT works in parallel using number of processes equals the number of cores of your processor
 * You may specify manually the number of threads you want RGT to use
     * I don't think of another reason than giving it less resources so that you can do something else with your computer comfortably 
 
 ## Let's genotype some repeats:
-* Download the RGT executable from [sourceforge](https://sourceforge.net/projects/rgt/) 
+* Download the RGT executable from [sourceforge](https://sourceforge.net/projects/rgt/) ([macOS executable](https://sourceforge.net/projects/rgt/files/macOS/, [linux executable](https://sourceforge.net/projects/rgt/files/Linux/))
+* unzip the zipped executable (RGT.zip for macOS and RGT_linux.zip for linux ; the name of the unzipped linux executable is RGT(linux). It can be renamed to remove parentheses or called in command lines using single quote marks (i.e. as 'RGT(linux)'))
 * Navigate to the directory RGT executable is in
 * command should look like this:
 
 `$ ./RGT -i path/to/your/fastqfiles -o path/to/your/desired/outputdirectory -s path/to/settings/file `
-
+or `$ ./'RGT(linux)' -i path/to/your/fastqfiles -o path/to/your/desired/outputdirectory -s path/to/settings/file ` (if you have not removed the parentheses from the linux executable)
 
 ## Why can't I install it using apt-get or pip:
 * Because I am a lazy person 💤  and I didn't put it on either
