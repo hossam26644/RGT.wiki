@@ -16,7 +16,7 @@
     * I don't think of another reason than giving it less resources so that you can do something else with your computer comfortably 
 
 ## Let's genotype some repeats:
-* Download the RGT executable from [sourceforge](https://sourceforge.net/projects/rgt/) ([macOS executable](https://sourceforge.net/projects/rgt/files/macOS/, [linux executable](https://sourceforge.net/projects/rgt/files/Linux/))
+* Download the RGT executable from [sourceforge](https://sourceforge.net/projects/rgt/) ([macOS executable](https://sourceforge.net/projects/rgt/files/macOS/), [linux executable](https://sourceforge.net/projects/rgt/files/Linux/))
 * unzip the zipped executable (RGT.zip for macOS and RGT_linux.zip for linux ; the name of the unzipped linux executable is RGT(linux). It can be renamed to remove parentheses or called in command lines using single quote marks (i.e. as 'RGT(linux)'))
 * Navigate to the directory RGT executable is in
 * command should look like this:
