@@ -4,7 +4,7 @@
 
 ### RGT exports five "things" as results:
 1. ####  The ResultsSummary.xlsx excel file
-    * Holds every genotyped sample
+    * Holds genotypes for every sample
     * Identified alleles structures
     * Discarded reads percentage
     * Flags
@@ -16,10 +16,10 @@
 4. #### 3D plots
     * Plots user defined units vs each other
         * User defines units for the x-axis, and units for the y-axis
-        * Structures number of units are plated with the number of reads having those structures
-5. ####  sample specific spreadsheet
+        * Structures number of units are plotted with the number of reads having those structures
+5. ####  sample-specific spreadsheet
     * For each sample a spreadsheet will be created, with three sheets:
-    * _genotype_ sheet will hold every identified structure, with the number of repeat units identified in it, and the number of reads having it
+    * _genotype_ sheet will hold every allele structure identified within the fastq file processed, with the number of repeat units identified in each allele structure, and the number of reads having it
     * _counts_ sheet will hold the number of repeat units (regardless of structure) and the number of reads having such a number
     * _unique counts_ is the same as the _counts_ sheet, except for it exports the number of the specific repeat units identified by the user
 
