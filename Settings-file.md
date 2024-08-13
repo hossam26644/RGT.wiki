@@ -21,8 +21,8 @@
 * Numbers are not put between quotation marks, e.g. `"max_interrupt_tract": 7` (putting this again for a reason)
 * Keys and values are separated by a colon ":"
 * Put a comma after every key-value pair except for the final one (meaning use commas as separators)
-* Some values excepts a list not a single value (like repeat units), in this case the value will be a list e.g. `"repeat_units": ["CAA","CAG"]` (items between square brackets, and every item is surrounded by quotation marks.
-* If you want to put a single value in for a key that accepts a list, put it as a single valued list e.g. `"repeat_units": ["CAA"]`
+* Some values accepts a list not a single value (like repeat units), in this case the value will be a list e.g. `"repeat_units": ["CAA","CAG"]` (items between square brackets, and every item is surrounded by quotation marks)
+* If you want to put a single value in for a key that accepts a list, put it as a single value list e.g. `"repeat_units": ["CAA"]`
 * Put every key-value pair on a separate line (to make it readable, won't make a difference for the software but conventions are made for a reason)
 
 
