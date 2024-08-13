@@ -10,4 +10,5 @@
     2. [2d plots](https://github.com/hossam26644/RGT/wiki/2d-plots)
     3. [3d plots](https://github.com/hossam26644/RGT/wiki/3d-plots)
     4. [File specific results](https://github.com/hossam26644/RGT/wiki/file-specific-results)
-5. [Troubleshooting](https://github.com/hossam26644/RGT/wiki/Troubleshooting)
+5. [Demo](https://github.com/hossam26644/RGT/wiki/Demo)
+6. [Troubleshooting](https://github.com/hossam26644/RGT/wiki/Troubleshooting)
