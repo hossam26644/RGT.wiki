@@ -33,7 +33,7 @@ or
 `./'RGT(linux)' -i /home/username/Documents/RGTdemoDirectory/inputfastqfilesdirectory -o RGToutputdirectory -s HD.json`  (if you have not removed the parentheses from the linux executable name)  
 (in the commands mentioned above, don't forget to replace _YourUsername_ by your actualy username on the linux computer you are using) 
 
-On an ubuntu 22.04.4 LTS computer running RGT on a single AMD Ryzen Threadripper 2950X 16-Core Processor, RGT processed GenerationScotland3D_blood_demo10kMiSeqR1.fastq with the command above in 22 seconds.
+On a linux computer (with ubuntu 22.04.4 LTS) running RGT on a single AMD Ryzen Threadripper 2950X 16-Core Processor, RGT processed GenerationScotland3D_blood_demo10kMiSeqR1.fastq with the command above in 22 seconds.
 
 ### Process demo RGT fastq file on Mac  
 1) download demo RGT fastq file from [here](https://github.com/hossam26644/RGT/blob/master/Demo/DemoFASTQinputR1file/GenerationScotland3D_blood_demo10kMiSeqR1.fastq) (e.g. by clicking on ![image](https://github.com/user-attachments/assets/bb360489-6aac-4156-8551-1fbf8e486700))  
@@ -63,7 +63,7 @@ or
 `./'RGT(linux)' -i /home/username/Documents/RGTdemoDirectory/inputfastqfilesdirectory -o RGToutputdirectory -s HD.json`  (if you have not removed the parentheses from the linux executable name)  
 (in the commands mentioned above, don't forget to replace _YourUsername_ by your actualy username on the linux computer you are using) 
 
-On an ubuntu 22.04.4 LTS computer running RGT on a single AMD Ryzen Threadripper 2950X 16-Core Processor, RGT processed GenerationScotland3D_blood_demo10kMiSeqR1.fastq with the command above in 22 seconds.
+On a Mac computer (with macOS 14.5) running RGT on a single 2.6 GHz 6-Core Intel Core i7rocessor, RGT processed GenerationScotland3D_blood_demo10kMiSeqR1.fastq with the command above in 50 seconds.
 
 
 
