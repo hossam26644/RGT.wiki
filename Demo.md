@@ -8,4 +8,13 @@ The Demo RGT fastq file ([GenerationScotland3D_blood_demo10kMiSeqR1.fastq](https
 
 ## Process demo RGT fastq file on linux
 1) download demo RGT fastq file from [here](https://github.com/hossam26644/RGT/blob/master/Demo/DemoFASTQinputR1file/GenerationScotland3D_blood_demo10kMiSeqR1.fastq) (e.g. by clicking on ![image](https://github.com/user-attachments/assets/bb360489-6aac-4156-8551-1fbf8e486700))
-2) download the RGT settings file HD.json from [here](https://sourceforge.net/projects/rgt/files/Settings_files_samples/HD.json/download)
+2) download the RGT settings file HD.json from [here](https://sourceforge.net/projects/rgt/files/Settings_files_samples/HD.json/download). This HD.json settings file is specifically designed for RGT to genotype the _HTT_ repeat between the start_flank "GAGTCCCTCAAGTCCTTC" and the end_flank "CTTCCTCAGCCGCCG" and is the one used in GeM-HD Consortium 2024 (https://doi.org/10.1101/2024.06.10.597797).
+3) 
+
+
+***
+
+Footnotes:  
+*The Generation Scotland Donor DNA Databank (GS:3D, Kerr et al. 2010 BMC Medical Genetics, 11(1), 166. [https://doi.org/10.1186/1471-2350-11-166](https://doi.org/10.1186/1471-2350-11-166)) has built a large collection of human control DNA samples and plasma from blood donors attending sessions at the Scottish National Blood Transfusion Service throughout Scotland. The purpose of GS:3D is to provide a long-term, well-maintained resource of human DNA control samples obtained with consent from the Scottish population. The collected data, DNA and plasma samples were unlinked and fully anonymised 28 days after collection. Recruitment took place during 2008 and the cohort contains almost exactly 5,000 samples and data. Ethical approval for the GS:3D study was obtained from the Scotland A Research Ethics Committee.
+
+Generation Scotland receives core support from the Chief Scientist Office of the Scottish Government Health Directorates and the Scottish Funding Council. We are grateful to all the individuals who took part, and the whole Generation Scotland team, which includes interviewers, computer and laboratory technicians, clerical workers, research scientists, volunteers, managers, receptionists, healthcare assistants and nurses.
