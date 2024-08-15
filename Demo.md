@@ -10,8 +10,9 @@ The Demo RGT fastq file ([GenerationScotland3D_blood_demo10kMiSeqR1.fastq](https
 1) download demo RGT fastq file from [here](https://github.com/hossam26644/RGT/blob/master/Demo/DemoFASTQinputR1file/GenerationScotland3D_blood_demo10kMiSeqR1.fastq) (e.g. by clicking on ![image](https://github.com/user-attachments/assets/bb360489-6aac-4156-8551-1fbf8e486700))
 2) download the RGT settings file HD.json from [here](https://sourceforge.net/projects/rgt/files/Settings_files_samples/HD.json/download). This HD.json settings file is specifically designed for RGT to genotype the _HTT_ repeat between the start_flank "GAGTCCCTCAAGTCCTTC" and the end_flank "CTTCCTCAGCCGCCG" and is the one used in GeM-HD Consortium 2024 ([link](https://doi.org/10.1101/2024.06.10.597797)).
 3) download RGT linux executable by clicking on the RGT_linux.zip link [here](https://sourceforge.net/projects/rgt/files/Linux/)
-4) unzip RGT_linux.zip. The name of the unzipped executable is RGT(linux). It can be renamed to remove parentheses (e.g. RGT_linux) or called in command line using single quote marks (i.e. as 'RGT(linux)')
+4) unzip RGT_linux.zip. The name of the unzipped executable is RGT(linux). It can be renamed to remove parentheses (e.g. RGT_linux in example below) or called in command line using single quote marks (i.e. as 'RGT(linux)')
 5) move the resulting RGT executable, HD.json settings file to a convenient directory (/home/username/Documents/RGTdemo directory in the example below) and the GenerationScotland3D_blood_demo10kMiSeqR1.fastq file in a directory below it (see directory and file tree below)
+```
 |
 |__/home/username/Documents/RGTdemoDirectory
                                       |
@@ -19,10 +20,17 @@ The Demo RGT fastq file ([GenerationScotland3D_blood_demo10kMiSeqR1.fastq](https
                                       |
                                       |__ HD.json
                                       |
-                                      |__ input_directory
-                                                   |__ GenerationScotland3D_blood_demo10kMiSeqR1.fastq
+                                      |__ inputfastqfilesdirectory
+                                                            |__ GenerationScotland3D_blood_demo10kMiSeqR1.fastq
+```
 
-assuming that 
+assuming you are using the above file and directory structure, do the following:  
+6) open terminal  
+7) change working directory by running the command ```cd  /home/username/Documents/RGTdemoDirectory``` in terminal  
+8) run the following command:  
+`./RGT_linux -i /home/username/Documents/RGTdemoDirectory/inputfastqfilesdirectory -o RGToutputdirectory -s HD.json`  
+or  
+`./'RGT(linux)' -i /home/username/Documents/RGTdemoDirectory/inputfastqfilesdirectory -o RGToutputdirectory -s HD.json`  (if you have not removed the parentheses from the linux executable name)
 
 
 
