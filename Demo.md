@@ -97,7 +97,7 @@ Within the RGToutputdirectory, the expected output file and directory structure 
 ```
 The top of GenerationScotland3D_blood_demo10kMiSeqR1.xlsx is
 ![Semantic description of image](https://github.com/hossam26644/RGT/blob/master/Demo/GenerationScotland3D_blood_demo10kMiSeqR1dotxlsx_screenshot.png)
-Clearly showing the two most abundant sequence structures detected by RGT between the start_flank "GAGTCCCTCAAGTCCTTC" and the end_flank "CTTCCTCAGCCGCCG" in GenerationScotland3D_blood_demo10kMiSeqR1.fastq as [CAG]15[CAACAG]2[CCGCCA]1[CCG]7[CCT]3[CAG]1 and [CAG]35[CAACAG]1[CCGCCA]1[CCG]7[CCT]2[CAG]1. Note also the presence of many other sequence structures.
+Showing the two most abundant sequence structures detected by RGT between the start_flank "GAGTCCCTCAAGTCCTTC" and the end_flank "CTTCCTCAGCCGCCG" in GenerationScotland3D_blood_demo10kMiSeqR1.fastq as [CAG]15[CAACAG]2[CCGCCA]1[CCG]7[CCT]3[CAG]1 and [CAG]35[CAACAG]1[CCGCCA]1[CCG]7[CCT]2[CAG]1. Note also the presence of many other sequence structures.
 
 The top of ResultsSummary.xlsx is
 ![Semantic description of image](https://github.com/hossam26644/RGT/blob/master/Demo/ResultsSummarydotxlsx_screenshot.png)
