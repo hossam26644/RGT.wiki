@@ -11,27 +11,26 @@ The Demo RGT fastq file ([GenerationScotland3D_blood_demo10kMiSeqR1.fastq](https
 2) download the RGT settings file HD.json from [here](https://sourceforge.net/projects/rgt/files/Settings_files_samples/HD.json/download). This HD.json settings file is specifically designed for RGT to genotype the _HTT_ repeat between the start_flank "GAGTCCCTCAAGTCCTTC" and the end_flank "CTTCCTCAGCCGCCG" and is the one used in GeM-HD Consortium 2024 ([link](https://doi.org/10.1101/2024.06.10.597797)).
 3) download RGT linux executable by clicking on the RGT_linux.zip link [here](https://sourceforge.net/projects/rgt/files/Linux/)
 4) unzip RGT_linux.zip. The name of the unzipped executable is RGT(linux). It can be renamed to remove parentheses (e.g. RGT_linux in example below) or called in command line using single quote marks (i.e. as 'RGT(linux)')
-5) move the resulting RGT executable, HD.json settings file to a convenient directory (/home/_YourUsername_/Documents/RGTdemo directory in the example below) and the GenerationScotland3D_blood_demo10kMiSeqR1.fastq file in a directory below it (see directory and file tree below)
+5) move the resulting RGT executable, HD.json settings file to a convenient directory (/Documents/RGTdemoDirectory in the example below) and the GenerationScotland3D_blood_demo10kMiSeqR1.fastq file in a directory below it (see directory and file tree below)
 ```
 |
-|__/home/_YourUsername_/Documents/RGTdemoDirectory
-                                      |
-                                      |__ RGTexecutable
-                                      |
-                                      |__ HD.json
-                                      |
-                                      |__ inputfastqfilesdirectory
-                                                            |__ GenerationScotland3D_blood_demo10kMiSeqR1.fastq
+|__/Documents/RGTdemoDirectory
+                        |
+                        |__ RGTexecutable
+                        |
+                        |__ HD.json
+                        |
+                        |__ inputfastqfilesdirectory
+                        |__ GenerationScotland3D_blood_demo10kMiSeqR1.fastq
 ```
 
 assuming you are using the above file and directory structure, do the following:  
 6) open terminal  
-7) change working directory by running the command ```cd  /home/_YourUsername_/Documents/RGTdemoDirectory``` in terminal (in that command, don't forget to replace _YourUsername_ by your actualy username on the linux computer you are using) 
+7) change working directory by running the command ```cd  /Documents/RGTdemoDirectory``` in terminal  
 8) run the following command:  
-`./RGT_linux -i /home/username/Documents/RGTdemoDirectory/inputfastqfilesdirectory -o RGToutputdirectory -s HD.json`  
+`./RGT_linux -i ./inputfastqfilesdirectory -o RGToutputdirectory -s HD.json`  
 or  
-`./'RGT(linux)' -i /home/username/Documents/RGTdemoDirectory/inputfastqfilesdirectory -o RGToutputdirectory -s HD.json`  (if you have not removed the parentheses from the linux executable name)  
-(in the commands mentioned above, don't forget to replace _YourUsername_ by your actualy username on the linux computer you are using) 
+`./'RGT(linux)' -i ./inputfastqfilesdirectory -o RGToutputdirectory -s HD.json`  (if you have not removed the parentheses from the linux executable name) 
 
 On a linux computer (with ubuntu 22.04.4 LTS) running RGT on a single AMD Ryzen Threadripper 2950X 16-Core Processor, RGT processed GenerationScotland3D_blood_demo10kMiSeqR1.fastq with the command above in 22 seconds.
 
@@ -40,28 +39,26 @@ On a linux computer (with ubuntu 22.04.4 LTS) running RGT on a single AMD Ryzen
 2) download the RGT settings file HD.json from [here](https://sourceforge.net/projects/rgt/files/Settings_files_samples/HD.json/download). This HD.json settings file is specifically designed for RGT to genotype the _HTT_ repeat between the start_flank "GAGTCCCTCAAGTCCTTC" and the end_flank "CTTCCTCAGCCGCCG" and is the one used in GeM-HD Consortium 2024 ([link](https://doi.org/10.1101/2024.06.10.597797))  
 3) download RGT linux executable by clicking on the RGT.zip link [here](https://sourceforge.net/projects/rgt/files/macOS/)
 4) unzip RGT.zip
-5) double-click on the unzipped executable. A message like "Cannot open because developper is unknown/considered untrusworthy" will appear. Close this message and click on "Open Anyway" next to "RGT message" in Settings/Privacy& 
-5) move the resulting RGT executable, HD.json settings file to a convenient directory (/home/_YourUsername_/Documents/RGTdemo directory in the example below) and the GenerationScotland3D_blood_demo10kMiSeqR1.fastq file in a directory below it (see directory and file tree below)
+5) double-click on the unzipped executable. A message like ""RGT" was blocked from use because it is not from an identified developer" will appear.
+6) Close this message and click on "Open Anyway" next to ""RGT" was blocked from use because it is not from an identified developer" in Settings/Privacy&Security (withint he "Settings" App from macOS)
+5) move the resulting RGT executable, HD.json settings file to a convenient directory (/Documents/RGTdemoDirectory in the example below) and the GenerationScotland3D_blood_demo10kMiSeqR1.fastq file in a directory below it (see directory and file tree below)
 ```
 |
-|__/home/_YourUsername_/Documents/RGTdemoDirectory
-                                      |
-                                      |__ RGTexecutable
-                                      |
-                                      |__ HD.json
-                                      |
-                                      |__ inputfastqfilesdirectory
-                                                            |__ GenerationScotland3D_blood_demo10kMiSeqR1.fastq
+|__/Documents/RGTdemoDirectory
+                        |
+                        |__ RGTexecutable
+                        |
+                        |__ HD.json
+                        |
+                        |__ inputfastqfilesdirectory
+                        |__ GenerationScotland3D_blood_demo10kMiSeqR1.fastq
 ```
 
 assuming you are using the above file and directory structure, do the following:  
 6) open terminal  
-7) change working directory by running the command ```cd  /home/_YourUsername_/Documents/RGTdemoDirectory``` in terminal (in that command, don't forget to replace _YourUsername_ by your actualy username on the linux computer you are using) 
+7) change working directory by running the command ```cd  /Documents/RGTdemoDirectory``` in terminal  
 8) run the following command:  
-`./RGT_linux -i /home/username/Documents/RGTdemoDirectory/inputfastqfilesdirectory -o RGToutputdirectory -s HD.json`  
-or  
-`./'RGT(linux)' -i /home/username/Documents/RGTdemoDirectory/inputfastqfilesdirectory -o RGToutputdirectory -s HD.json`  (if you have not removed the parentheses from the linux executable name)  
-(in the commands mentioned above, don't forget to replace _YourUsername_ by your actualy username on the linux computer you are using) 
+`./RGT -i ./inputfastqfilesdirectory -o RGToutputdirectory -s HD.json` 
 
 On a Mac computer (with macOS 14.5) running RGT on a single 2.6 GHz 6-Core Intel Core i7rocessor, RGT processed GenerationScotland3D_blood_demo10kMiSeqR1.fastq with the command above in 50 seconds.
 
