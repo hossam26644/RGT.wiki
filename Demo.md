@@ -90,7 +90,14 @@ Within the RGToutputdirectory, the expected output file and directory structure 
                |                |__GenerationScotland3D_blood_demo10kMiSeqR1.xlsx
                |
                |__Plots
-               |    |__
+               |    |__3d_plots
+               |    |       |__GenerationScotland3D_blood_demo10kMiSeqR1.png
+               |    |
+               |    |__specified-units-count-plots
+               |    |       |__GenerationScotland3D_blood_demo10kMiSeqR1.png
+               |    |
+               |    |__specified-units-count-plots
+               |            |__GenerationScotland3D_blood_demo10kMiSeqR1.png
                |
                |__ RGToutputdirectory
 
