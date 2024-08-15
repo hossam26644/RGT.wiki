@@ -1,5 +1,5 @@
 ## An example (To make life easier):
-* Put the RGT executable in the directory containing the input fastq files directory
+* Put the RGT executable in the directory containing the input fastq files
 * Choose the output directory in the directory containing the input fastq files directory, e.g:
 ```
 |
