@@ -60,7 +60,7 @@ assuming you are using the above file and directory structure, do the following:
 8) run the following command:  
 `./RGT -i ./inputfastqfilesdirectory -o RGToutputdirectory -s HD.json` 
 
-On a Mac computer (with macOS 14.5) running RGT on a single 2.6 GHz 6-Core Intel Core i7rocessor, RGT processed GenerationScotland3D_blood_demo10kMiSeqR1.fastq with the command above in 50 seconds.
+On a Mac computer (with macOS 14.5) running RGT on a single 2.6 GHz 6-Core Intel Core i7 processor, RGT processed GenerationScotland3D_blood_demo10kMiSeqR1.fastq with the command above in 50 seconds.
 
 
 
