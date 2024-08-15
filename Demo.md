@@ -21,7 +21,7 @@ The Demo RGT fastq file ([GenerationScotland3D_blood_demo10kMiSeqR1.fastq](https
                         |__ HD.json
                         |
                         |__ inputfastqfilesdirectory
-                        |__ GenerationScotland3D_blood_demo10kMiSeqR1.fastq
+                                              |__ GenerationScotland3D_blood_demo10kMiSeqR1.fastq
 ```
 
 assuming you are using the above file and directory structure, do the following:  
@@ -51,7 +51,8 @@ On a linux computer (with ubuntu 22.04.4 LTS) running RGT on a single AMD Ryzen
                         |__ HD.json
                         |
                         |__ inputfastqfilesdirectory
-                        |__ GenerationScotland3D_blood_demo10kMiSeqR1.fastq
+                                              |__ GenerationScotland3D_blood_demo10kMiSeqR1.fastq
+
 ```
 
 assuming you are using the above file and directory structure, do the following:  
@@ -62,9 +63,42 @@ assuming you are using the above file and directory structure, do the following:
 
 On a Mac computer (with macOS 14.5) running RGT on a single 2.6 GHz 6-Core Intel Core i7 processor, RGT processed GenerationScotland3D_blood_demo10kMiSeqR1.fastq with the command above in 50 seconds.
 
+### Expected output
 
+Running RGT as described above will result in the following file and directory structure:
+```
+|
+|__/Documents/RGTdemoDirectory
+                        |
+                        |__ RGTexecutable
+                        |
+                        |__ HD.json
+                        |
+                        |__ inputfastqfilesdirectory
+                        |                     |__ GenerationScotland3D_blood_demo10kMiSeqR1.fastq
+                        |
+                        |__ RGToutputdirectory
+```
+Within the RGToutputdirectory, the expected output file and directory structure is the following:
+```
+|
+|__RGToutputdirectory
+               |               
+               |__ResultsSummary.xlsx
+               |
+               |__FilesSpecificResults
+               |                |__GenerationScotland3D_blood_demo10kMiSeqR1.xlsx
+               |
+               |__Plots
+               |    |__
+               |
+               |__ RGToutputdirectory
 
+```
 
+The top of ResultsSummary.xlsx is
+![Semantic description of image](https://github.com/hossam26644/RGT/blob/master/Demo/ResultsSummarydotxlsx_screenshot.png)
+Clearly showing the two _HTT_ alleles genotyped by RGT from GenerationScotland3D_blood_demo10kMiSeqR1.fastq between the start_flank "GAGTCCCTCAAGTCCTTC" and the end_flank "CTTCCTCAGCCGCCG" as [CAG]15[CAACAG]2[CCGCCA]1[CCG]7[CCT]3[CAG]1 and [CAG]35[CAACAG]1[CCGCCA]1[CCG]7[CCT]2[CAG]1
 
 ***
 
