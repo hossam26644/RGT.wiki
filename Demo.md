@@ -33,7 +33,7 @@ or
 `./'RGT(linux)' -i /home/username/Documents/RGTdemoDirectory/inputfastqfilesdirectory -o RGToutputdirectory -s HD.json`  (if you have not removed the parentheses from the linux executable name)  
 (don't forget to replace _YourUsername_ in the commands mentioned above by your actualy username on the linux computer you are using) 
 
-
+On an ubuntu 22.04.4 LTS computer running RGT on a single AMD Ryzen Threadripper 2950X 16-Core Processor, RGT processed GenerationScotland3D_blood_demo10kMiSeqR1.fastq with the command above in 22 seconds.
 
 ***
 
