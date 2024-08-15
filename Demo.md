@@ -26,11 +26,11 @@ The Demo RGT fastq file ([GenerationScotland3D_blood_demo10kMiSeqR1.fastq](https
 
 assuming you are using the above file and directory structure, do the following:  
 6) open terminal  
-7) change working directory by running the command ```cd  /Documents/RGTdemoDirectory``` in terminal  
+7) change working directory by running the command ```cd  Documents/RGTdemoDirectory``` in terminal  
 8) run the following command:  
-`./RGT_linux -i ./inputfastqfilesdirectory -o RGToutputdirectory -s HD.json`  
+```./RGT_linux -i ./inputfastqfilesdirectory -o RGToutputdirectory -s HD.json``` 
 or  
-`./'RGT(linux)' -i ./inputfastqfilesdirectory -o RGToutputdirectory -s HD.json`  (if you have not removed the parentheses from the linux executable name) 
+```./'RGT(linux)' -i ./inputfastqfilesdirectory -o RGToutputdirectory -s HD.json```  (if you have not removed the parentheses from the linux executable name) 
 
 On a linux computer (with ubuntu 22.04.4 LTS) running RGT on a single AMD Ryzen Threadripper 2950X 16-Core Processor, RGT processed GenerationScotland3D_blood_demo10kMiSeqR1.fastq with the command above in 22 seconds.
 
@@ -57,9 +57,9 @@ On a linux computer (with ubuntu 22.04.4 LTS) running RGT on a single AMD Ryzen
 
 assuming you are using the above file and directory structure, do the following:  
 6) open terminal  
-7) change working directory by running the command ```cd  /Documents/RGTdemoDirectory``` in terminal  
+7) change working directory by running the command ```cd  Documents/RGTdemoDirectory``` in terminal  
 8) run the following command:  
-`./RGT -i ./inputfastqfilesdirectory -o RGToutputdirectory -s HD.json` 
+```./RGT -i ./inputfastqfilesdirectory -o RGToutputdirectory -s HD.json``` 
 
 On a Mac computer (with macOS 14.5) running RGT on a single 2.6 GHz 6-Core Intel Core i7 processor, RGT processed GenerationScotland3D_blood_demo10kMiSeqR1.fastq with the command above in 50 seconds.
 
