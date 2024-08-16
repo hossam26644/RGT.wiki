@@ -1,7 +1,9 @@
 > "Do what you can, with all you have, wherever you are" Theodore Roosevelt 
 
 ## Using RGT is straightforward, all you need is:
-### 1. The RGT [linux executable][linux executable](https://sourceforge.net/projects/rgt/files/Linux/) (tested on Ubuntu Ubuntu 18.10 and above) or the RGT [macOS executable](https://sourceforge.net/projects/rgt/files/macOS/) (tested on macOS 12.7.5 and macOS 14.5)
+### 1. The RGT executable:
+* [linux executable](https://sourceforge.net/projects/rgt/files/Linux/) (tested on Ubuntu Ubuntu 18.10 and above)
+* or [macOS executable](https://sourceforge.net/projects/rgt/files/macOS/) (tested on macOS 12.7.5 and macOS 14.5)
 ### 2. The fastq files:
 * One direction amplicon sequencing reads (forward or reverse)
 * Preferably demultiplexed
