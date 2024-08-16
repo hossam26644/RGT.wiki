@@ -103,7 +103,7 @@ Within the RGToutputdirectory, the expected output file and directory structure 
 
 ```
 
-The content of the expected output directory if running RGT as described above can be seen [here](https://github.com/hossam26644/RGT/tree/master/Demo/RGToutputDemoFASTQinputR1file)
+The content of the expected output directory obtained if running RGT as described above can be seen [here](https://github.com/hossam26644/RGT/tree/master/Demo/RGToutputDemoFASTQinputR1file)
 
 The top of GenerationScotland3D_blood_demo10kMiSeqR1.xlsx is
 ![Semantic description of image](https://github.com/hossam26644/RGT/blob/master/Demo/GenerationScotland3D_blood_demo10kMiSeqR1dotxlsx_screenshot.png)
