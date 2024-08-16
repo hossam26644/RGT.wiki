@@ -1,16 +1,17 @@
 > "Do what you can, with all you have, wherever you are" Theodore Roosevelt 
 
 ## Using RGT is straightforward, all you need is:
-### 1. The fastq files:
+### 1. The RGT [linux executable][linux executable](https://sourceforge.net/projects/rgt/files/Linux/) (tested on Ubuntu Ubuntu 18.10 and above) or the RGT [macOS executable](https://sourceforge.net/projects/rgt/files/macOS/) (tested on macOS 12.7.5 and macOS 14.5)
+### 2. The fastq files:
 * One direction amplicon sequencing reads (forward or reverse)
 * Preferably demultiplexed
-### 2. Settings file
+### 3. Settings file
 * You can check the settings file from [here](https://github.com/hossam26644/RGT/wiki/Settings-file)
 * You can take a look on sample settings files from [here](https://sourceforge.net/projects/rgt/files/Settings_files_samples/)
-### 3. Output directory
+### 4. Output directory
 * You may want to specify an output directory for the results
 * If the output directory doesn't already exists, RGT will create it for you
-### 4. Number of threads (optional)
+### 5. Number of threads (optional)
 * By default RGT works in parallel using number of processes equals the number of cores of your processor
 * You may specify manually the number of threads you want RGT to use
     * I don't think of another reason than giving it less resources so that you can do something else with your computer comfortably 
