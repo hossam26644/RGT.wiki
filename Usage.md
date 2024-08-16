@@ -26,8 +26,4 @@ or
 `$ ./'RGT(linux)' -i path/to/your/inputfastqfilesdirectory -o path/to/your/desired/outputdirectory -s path/to/settings/file ` (if you have not removed the parentheses from the linux executable name)
 
 ## Why can't I install it using apt-get or pip:
-* Because I am a lazy person 💤  and I didn't put it on either
-
-## What if I want to run it from the source code?
-* `$  pip3 install -r requirements.txt`
-* `$  python3 main.py`
+* To avoid problems often associated with the versions of dependencies when using apt-get and pip, we decided to only provide RGT as and executable.
