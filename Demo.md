@@ -30,7 +30,13 @@ assuming you are using the above file and directory structure, do the following:
 8) run the following command:  
 ```./RGT_linux -i ./inputfastqfilesdirectory -o RGToutputdirectory -s HD.json``` 
 or  
-```./'RGT(linux)' -i ./inputfastqfilesdirectory -o RGToutputdirectory -s HD.json```  (if you have not removed the parentheses from the linux executable name) 
+```./'RGT(linux)' -i ./inputfastqfilesdirectory -o RGToutputdirectory -s HD.json```  (if you have not removed the parentheses from the linux executable name)
+
+if, after running one of the commands above, you get a "Permission denied" error message it is possibly because the RGT executable does not have the 'executable' permission on your linux computer. To allow your linux computer to execute the RGT executable run the following command in the working directory that contains the RGT executable:  
+```chmod +x RGT_linux```  
+or  
+```chmod +x 'RGT(linux)'``` (if you have not removed the parentheses from the linux executable name)  
+you can now rerun the command described in 8) above
 
 On a linux computer (with ubuntu 22.04.4 LTS) running RGT on a single AMD Ryzen Threadripper 2950X 16-Core Processor, RGT processed GenerationScotland3D_blood_demo10kMiSeqR1.fastq with the command above in 22 seconds.
 
