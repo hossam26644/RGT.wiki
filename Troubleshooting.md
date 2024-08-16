@@ -23,4 +23,11 @@
 
 * ## Settings file should be in json format?
      * Make sure your settings file has the .json extension 
-     * make sure your settings file name has no dots "."
+     * make sure your settings file name has no dots "."  
+
+
+* ## "Permission denied" error message after running RGT command
+     * if, after running and RGT command like ```./RGT_linux -i ./inputfastqfilesdirectory -o RGToutputdirectory -s settingsFile.json ```, you get a "Permission denied" error message it is possibly because the RGT executable does not have the 'executable' permission. To allow your computer to execute the RGT executable, run the following command in the working directory that contains the RGT executable:
+```chmod +x RGT_linux```
+
+     * you should now be able to run RGT using the command ```./RGT_linux -i ./inputfastqfilesdirectory -o RGToutputdirectory -s HD.json```
