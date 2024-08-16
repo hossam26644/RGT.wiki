@@ -30,6 +30,5 @@ or
 
 ## What if I want to run it from the source code?
 
-    $  pip3 install -r requirements.txt
-    $  python3 main.py -i path/to/your/inputfastqfilesdirectory -o path/to/your/desired/outputdirectory -s path/to/settings/file
-""
+`$  pip3 install -r requirements.txt` (this installation takes less than 5 min)  
+`$  python3 main.py -i path/to/your/inputfastqfilesdirectory -o path/to/your/desired/outputdirectory -s path/to/settings/file`
