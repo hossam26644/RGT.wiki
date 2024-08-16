@@ -115,7 +115,6 @@ Showing the two _HTT_ alleles genotyped by RGT from GenerationScotland3D_blood_d
 
 ***
 
-Footnotes:  
+Footnote:  
 *The Generation Scotland Donor DNA Databank (GS:3D, Kerr et al. 2010 BMC Medical Genetics, 11(1), 166. [https://doi.org/10.1186/1471-2350-11-166](https://doi.org/10.1186/1471-2350-11-166)) has built a large collection of human control DNA samples and plasma from blood donors attending sessions at the Scottish National Blood Transfusion Service throughout Scotland. The purpose of GS:3D is to provide a long-term, well-maintained resource of human DNA control samples obtained with consent from the Scottish population. The collected data, DNA and plasma samples were unlinked and fully anonymised 28 days after collection. Recruitment took place during 2008 and the cohort contains almost exactly 5,000 samples and data. Ethical approval for the GS:3D study was obtained from the Scotland A Research Ethics Committee.
-
 Generation Scotland receives core support from the Chief Scientist Office of the Scottish Government Health Directorates and the Scottish Funding Council. We are grateful to all the individuals who took part, and the whole Generation Scotland team, which includes interviewers, computer and laboratory technicians, clerical workers, research scientists, volunteers, managers, receptionists, healthcare assistants and nurses.
