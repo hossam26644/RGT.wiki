@@ -20,7 +20,7 @@
 
 ## Let's genotype some repeats:
 * Download the RGT executable from [sourceforge](https://sourceforge.net/projects/rgt/) ([macOS executable](https://sourceforge.net/projects/rgt/files/macOS/), [linux executable](https://sourceforge.net/projects/rgt/files/Linux/)). Typical download time is less than a minute using a standard internet connection.
-* unzip the zipped executable (RGT.zip for macOS and RGT_linux.zip for linux ; the name of the unzipped linux executable is RGT(linux). It can be renamed to remove parentheses or called in command lines using single quote marks (i.e. as 'RGT(linux)'))
+* unzip the zipped executable (RGT.zip for macOS and RGT_linux.zip for linux. The name of the unzipped linux executable is RGT(linux). It can be renamed to remove parentheses or called in command lines using single quote marks (i.e. as 'RGT(linux)'). On some Mac computers, macOS unzips RGT.zip automatically after download is complete soe unzipping may sometimes not be necessary on some Mac computers)
 * Navigate to the directory RGT executable is in
 * command should look like this:
 
